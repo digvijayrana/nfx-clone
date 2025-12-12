@@ -1,0 +1,37 @@
+[
+  {
+    "_id": "n1a2b3c4-d5e6-7f8a-9b0c-1d2e3f4a5b6c",
+    "title": "Holiday Notice - Republic Day",
+    "description": "School will remain closed on account of Republic Day.",
+    "date": "2026-01-26T00:00:00.000Z",
+    "category": "Holiday"
+  },
+  {
+    "_id": "n2b3c4d5-e6f7-8a9b-0c1d-2e3f4a5b6c7d",
+    "title": "Exam Schedule Released",
+    "description": "Final exam schedule for Grade 10 and 12 has been published.",
+    "date": "2026-02-10T09:00:00.000Z",
+    "category": "Examination"
+  },
+  {
+    "_id": "n3c4d5e6-f7a8-9b0c-1d2e-3f4a5b6c7d8e",
+    "title": "Parent-Teacher Meeting",
+    "description": "PTM scheduled for parents of Grade 6 to Grade 8.",
+    "date": "2026-03-01T17:00:00.000Z",
+    "category": "Meeting"
+  },
+  {
+    "_id": "n4d5e6f7-a8b9-0c1d-2e3f-4a5b6c7d8e9f",
+    "title": "Library Book Fair",
+    "description": "A book fair will be organized in the school library for students.",
+    "date": "2026-04-15T10:00:00.000Z",
+    "category": "Event"
+  },
+  {
+    "_id": "n5e6f7a8-b9c0-1d2e-3f4a-5b6c7d8e9f0a",
+    "title": "Fee Payment Reminder",
+    "description": "Reminder: Last date for fee payment is approaching.",
+    "date": "2026-05-05T00:00:00.000Z",
+    "category": "Finance"
+  }
+]

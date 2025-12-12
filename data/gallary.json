@@ -1,0 +1,32 @@
+[
+  {
+    "_id": "g1a2b3c4-d5e6-7f8a-9b0c-1d2e3f4a5b6c",
+    "title": "Annual Day Highlights",
+    "imageUrl": "https://example.com/images/annual-day-1.jpg",
+    "date": "2026-02-20T15:00:00.000Z"
+  },
+  {
+    "_id": "g2b3c4d5-e6f7-8a9b-0c1d-2e3f4a5b6c7d",
+    "title": "Art Exhibition 2026",
+    "imageUrl": "https://example.com/images/art-exhibit-1.jpg",
+    "date": "2026-03-05T10:00:00.000Z"
+  },
+  {
+    "_id": "g3c4d5e6-f7a8-9b0c-1d2e-3f4a5b6c7d8e",
+    "title": "Sports Day Winners",
+    "imageUrl": "https://example.com/images/sports-day-1.jpg",
+    "date": "2026-04-12T09:00:00.000Z"
+  },
+  {
+    "_id": "g4d5e6f7-a8b9-0c1d-2e3f-4a5b6c7d8e9f",
+    "title": "Music Night Performance",
+    "imageUrl": "https://example.com/images/music-night-1.jpg",
+    "date": "2026-05-18T18:30:00.000Z"
+  },
+  {
+    "_id": "g5e6f7a8-b9c0-1d2e-3f4a-5b6c7d8e9f0a",
+    "title": "Science Project Display",
+    "imageUrl": "https://example.com/images/science-project-1.jpg",
+    "date": "2026-06-08T11:00:00.000Z"
+  }
+]

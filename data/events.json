@@ -1,0 +1,42 @@
+[
+  {
+    "_id": "b1e8f3c2-4a9d-4d2b-9c2f-1a2b3c4d5e6f",
+    "title": "Annual Science Fair",
+    "description": "A school-wide science fair showcasing student projects across grades.",
+    "shortDescription": "Student science projects and exhibitions.",
+    "date": "2026-02-15T10:00:00.000Z",
+    "location": "Main Auditorium"
+  },
+  {
+    "_id": "f2a9c3d4-5b6e-7f8a-9b0c-1d2e3f4a5b6c",
+    "title": "Inter-School Football Tournament",
+    "description": "A friendly football tournament between local schools with knockout rounds.",
+    "shortDescription": "Football tournament for middle and high school teams.",
+    "date": "2026-03-10T08:30:00.000Z",
+    "location": "Sports Ground"
+  },
+  {
+    "_id": "a3b4c5d6-7e8f-9a0b-1c2d-3e4f5a6b7c8d",
+    "title": "Parent-Teacher Evening",
+    "description": "An evening for parents to meet teachers, discuss student progress, and attend mini-sessions.",
+    "shortDescription": "Meet teachers and review student progress.",
+    "date": "2026-04-05T17:00:00.000Z",
+    "location": "Room 101"
+  },
+  {
+    "_id": "d4c3b2a1-0f9e-8d7c-6b5a-4e3d2c1b0a9f",
+    "title": "Art & Culture Fest",
+    "description": "A day celebrating music, dance, and visual arts with performances and workshops.",
+    "shortDescription": "Performances and art workshops.",
+    "date": "2026-05-20T11:00:00.000Z",
+    "location": "Open Air Stage"
+  },
+  {
+    "_id": "e5f6a7b8-9c0d-1e2f-3a4b-5c6d7e8f9a0b",
+    "title": "Career Guidance Seminar",
+    "description": "Guest speakers from universities and industries provide guidance on higher education and careers.",
+    "shortDescription": "Talks on career options and college admissions.",
+    "date": "2026-06-12T09:30:00.000Z",
+    "location": "Conference Hall"
+  }
+]

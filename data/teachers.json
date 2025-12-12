@@ -1,0 +1,42 @@
+[
+  {
+    "_id": "t1a2b3c4-d5e6-7f8a-9b0c-1d2e3f4a5b6c",
+    "name": "Mrs. Anita Sharma",
+    "subject": "Mathematics",
+    "desigantion": "Senior Math Teacher",
+    "bio": "10+ years teaching experience, specializes in algebra and calculus.",
+    "image": "https://example.com/images/teachers/anita-sharma.jpg"
+  },
+  {
+    "_id": "t2b3c4d5-e6f7-8a9b-0c1d-2e3f4a5b6c7d",
+    "name": "Mr. Rahul Mehta",
+    "subject": "Science",
+    "desigantion": "Science Teacher",
+    "bio": "Physics and Chemistry teacher with focus on practical experiments.",
+    "image": "https://example.com/images/teachers/rahul-mehta.jpg"
+  },
+  {
+    "_id": "t3c4d5e6-f7a8-9b0c-1d2e-3f4a5b6c7d8e",
+    "name": "Ms. Priya Nair",
+    "subject": "English",
+    "desigantion": "English Teacher",
+    "bio": "English literature and language instructor, leads the debate club.",
+    "image": "https://example.com/images/teachers/priya-nair.jpg"
+  },
+  {
+    "_id": "t4d5e6f7-a8b9-0c1d-2e3f-4a5b6c7d8e9f",
+    "name": "Mr. Suresh Iyer",
+    "subject": "History",
+    "desigantion": "Social Studies Teacher",
+    "bio": "History teacher with emphasis on interactive learning.",
+    "image": "https://example.com/images/teachers/suresh-iyer.jpg"
+  },
+  {
+    "_id": "t5e6f7a8-b9c0-1d2e-3f4a-5b6c7d8e9f0a",
+    "name": "Mrs. Kavita Rao",
+    "subject": "Computer Science",
+    "desigantion": "Computer Lab Incharge",
+    "bio": "Teaches programming fundamentals and leads robotics club.",
+    "image": "https://example.com/images/teachers/kavita-rao.jpg"
+  }
+]
